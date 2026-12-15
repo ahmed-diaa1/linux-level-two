@@ -1,5 +1,7 @@
 # لينكس المستوى التاني
 
+النسخة الإنجليزية: [linux-level-two-en](https://github.com/ahmed-diaa1/linux-level-two-en)  
+
 ده المستوى التاني بعد [لينكس من الصفر](https://github.com/ahmed-diaa1/linux-from-zero)  
 اللي هناك علّمك تتحرك في النظام  
 واللي هنا بيدخلك جوه النواة والذاكرة والقرص والأرقام اللي بتتحرك  
